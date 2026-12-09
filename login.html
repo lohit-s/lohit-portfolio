@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Lohit S</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+<a class="logo" href="index.html">LOHIT<span>.</span></a>
+<nav><a href="index.html">Home</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<main class="section">
+<div class="glass" style="max-width:450px;margin:auto">
+<h2 style="font-family:'Space Grotesk';margin-bottom:25px">Welcome Back</h2>
+<form id="loginForm" class="contact-form">
+<input type="email" id="email" placeholder="Email" required>
+<input type="password" id="password" placeholder="Password" required>
+<button class="btn primary" type="submit">Login</button>
+<p id="loginStatus"></p>
+</form>
+</div>
+</main>
+<footer>© 2026 Lohit S</footer>
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  document.getElementById("loginStatus").textContent =
+    "This is a demo login page. Connect Firebase Authentication for real login.";
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Lohit S</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+<a class="logo" href="index.html">LOHIT</span></a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav id="navMenu">
+<a href="index.html">Home</a>
+<a href="visuals.html">Visuals</a>
+<a class="active" href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="section">
+<div class="section-heading">
+<span>LET'S CONNECT</span>
+<h2>Have an idea? <span>Contact me.</span></h2>
+</div>
+<div class="glass">
+<form id="contactForm" class="contact-form">
+<input name="name" placeholder="Your name" required>
+<input name="email" type="email" placeholder="Your email" required>
+<textarea name="message" placeholder="Your message" rows="6" required></textarea>
+<button class="btn primary" type="submit">Send Message ↗</button>
+<p id="formStatus"></p>
+</form>
+</div>
+</main>
+<footer>© 2026 Lohit S</footer>
+<script src="script.js"></script>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const f = e.target;
+  const email = "YOUR_EMAIL@example.com";
+  const body = "From: " + f.email.value + "\n\n" + f.message.value;
+  document.getElementById("formStatus").textContent = "Opening your email app...";
+  window.location.href = "mailto:" + email +
+    "?subject=" + encodeURIComponent("Portfolio message from " + f.name.value) +
+    "&body=" + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
